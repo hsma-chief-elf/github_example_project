@@ -15,3 +15,16 @@ def calculate_days_until_christmas() -> int:
 
     return (christmas-today).days
 
+def return_day_of_week(input_date:date) -> str:
+    """Calculates the day of the week for a given date and returns a message
+    confirming the date and the name of the weekday
+
+    Args:
+        input_date: The given date in date format
+
+    Returns:
+        String representing the date with the day name
+    """
+    name_of_day = input_date.strftime("%A")
+    return (f"{input_date} is a {name_of_day}")
+
